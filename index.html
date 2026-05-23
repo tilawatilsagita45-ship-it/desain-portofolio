@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio & Resume Saya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pinkMuda: '#FCD1E6',
+                        pinkLembut: '#FEE6F2',
+                        biruMuda: '#C7E2FF',
+                        biruLembut: '#E0F0FF',
+                        putih: '#FFFFFF',
+                        krem: '#FFFAF0',
+                        teks: '#444444',
+                    },
+                    fontFamily: {
+                        utama: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .bayangan {
+                box-shadow: 0 6px 20px rgba(200, 150, 220, 0.12);
+            }
+            .bulat {
+                border-radius: 20px;
+            }
+            .bulat-lebih {
+                border-radius: 30px;
+            }
+            .gradasi-baru {
+                background: linear-gradient(135deg, #FFFFFF 0%, #FFF8E6 50%, #FEE6F2 100%);
+            }
+            .sembunyi {
+                display: none !important;
+            }
+            .muncul {
+                display: flex !important;
+            }
+            .garis-kotak {
+                border: 2px solid #FCD1E6;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap">
+</head>
+<body class="gradasi-baru font-utama text-teks min-h-screen">
+
+    <div class="container mx-auto px-4 py-16 max-w-3xl">
+
+        <!-- JUDUL UTAMA -->
+        <div class="text-center mb-8">
+            <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold text-pink-500 drop-shadow-md">Portofolio</h1>
+        </div>
+
+        <!-- BAGIAN ATAS: FOTO & TENTANG SAYA -->
+        <div class="grid md:grid-cols-3 gap-6 mb-8">
+            
+            <!-- KOLOM KIRI: FOTO PROFIL -->
+            <div class="md:col-span-1">
+                <div class="bg-putih bulat-lebih p-4 bayangan garis-kotak h-full">
+                    <div class="w-full aspect-square rounded-2xl overflow-hidden border-4 border-pinkLembut mx-auto">
+                        <!-- 📸 TEMPAT FOTO KAMU -->
+                        <img src="foto saya.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOLOM KANAN: TENTANG SAYA & KONTAK -->
+            <div class="md:col-span-2">
+                <div class="bg-putih/90 bulat-lebih p-6 bayangan h-full garis-kotak">
+                    <h2 class="text-2xl font-bold text-pink-600 mb-3 flex items-center">
+                        <i class="fa fa-paperclip mr-2"></i> Tentang Saya
+                    </h2>
+                    <p class="text-teks/80 leading-relaxed mb-5">
+                        Halo! Nama saya Tilawatil Sagita Saya seorang mahasiswa , Saya sangat menyukai desain karena senang menciptakan sesuatu yang indah dan rapi. Selain itu, hobi utama saya adalah memasak, menurut saya, rasanya seru sekali bisa berkreasi menciptakan makanan enak, baik untuk diri sendiri maupun orang lain. Saya selalu berusaha memberikan yang terbaik dalam segala hal, senang berpikir positif, dan selalu ingin belajar hal-hal baru supaya bisa terus berkembang jadi lebih baik lagi.
+                    </p>
+                    
+                    <h3 class="text-lg font-semibold text-pink-600 mb-2">📫 Kontak</h3>
+                    <div class="space-y-1 text-sm">
+                        <p class="flex items-center gap-2"><i class="fa fa-envelope-o text-pink-400"></i> tilawatilsagita45@email.com</p>
+                        <p class="flex items-center gap-2"><i class="fa fa-whatsapp text-pink-400"></i> +62 87845646441</p>
+                        <p class="flex items-center gap-2"><i class="fa fa-map-marker text-pink-400"></i> Suela, Lombok Timur</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BAGIAN DATA DIRI -->
+        <div class="bg-putih bulat-lebih p-6 bayangan mb-8 garis-kotak">
+            <h2 class="text-2xl font-bold text-pink-600 mb-4 flex items-center">
+                <i class="fa fa-id-badge mr-2"></i> Data Diri
+            </h2>
+            <div class="grid md:grid-cols-2 gap-4 text-lg">
+                <div>
+                    <p><span class="font-semibold text-pink-500">Nama :</span> Tilawatil Sagita</p>
+                    <p><span class="font-semibold text-pink-500">Umur :</span> 21 Tahun</p>
+                    <p><span class="font-semibold text-pink-500">Tanggal Lahir :</span> 10 Agustus 2005</p>
+                </div>
+                <div>
+                    <p><span class="font-semibold text-pink-500">Kampus :</span> Universitas Hamzanwadi</p>
+                    <p><span class="font-semibold text-pink-500">Jurusan :</span> Pendidikan Informatika</p>
+                    <p><span class="font-semibold text-pink-500">Hobi :</span> Desain DanMemasak</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BAGIAN PENDIDIKAN & KEAHLIAN -->
+        <div class="grid md:grid-cols-2 gap-6 mb-8">
+            
+            <!-- KOLOM KIRI: PENDIDIKAN -->
+            <div class="bg-putih bulat-lebih p-6 bayangan garis-kotak">
+                <h2 class="text-2xl font-bold text-biru-600 mb-4 flex items-center">
+                    <i class="fa fa-graduation-cap mr-2"></i> Pendidikan
+                </h2>
+                <div class="space-y-3">
+                    <div class="bg-biruLembut/40 p-3 bulat">
+                        <p class="font-semibold">2024 - Sekarang</p>
+                        <p>Universitas Hamzanwadi</p>
+                        <p class="text-sm text-teks/70">Jurusan Pendidikan Informatika</p>
+                    </div>
+                    <div class="bg-biruLembut/40 p-3 bulat">
+                        <p class="font-semibold">2021 - 2024</p>
+                        <p>SMA NEGRI 1 SUELA</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOLOM KANAN: KEAHLIAN (DESAIN & MEMASAK) -->
+            <div class="bg-putih bulat-lebih p-6 bayangan garis-kotak">
+                <h2 class="text-2xl font-bold text-pink-600 mb-4 flex items-center">
+                    <i class="fa fa-star mr-2"></i> Keahlian
+                </h2>
+                <div class="flex flex-col items-center justify-center gap-4 h-full">
+                    <span class="bg-pinkLembut/60 px-8 py-2 bulat font-semibold text-pink-600 text-lg shadow-sm w-36 text-center">🎨 Desain</span>
+                    <span class="bg-biruLembut/60 px-8 py-2 bulat font-semibold text-biru-600 text-lg shadow-sm w-36 text-center">🍳 Memasak</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BAGIAN PROYEK SAYA (BISA DIKLIK - SUDAH DIPERBAIKI) -->
+        <div class="bg-putih bulat-lebih p-6 bayangan mb-8 garis-kotak">
+            <h2 class="text-2xl font-bold text-pink-600 mb-6 text-center flex items-center justify-center">
+                <i class="fa fa-folder-open-o mr-2"></i> Proyek & Tugas Saya
+            </h2>
+            
+            <!-- KARTU PROYEK -->
+            <div class="max-w-md mx-auto">
+                <div onclick="bukaProyek()" class="cursor-pointer bg-krem/70 bulat p-6 bayangan border-2 border-pinkMuda/50 text-center transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                    <div class="w-16 h-16 bg-pinkMuda/40 rounded-full flex items-center justify-center text-2xl mx-auto mb-3">🐘</div>
+                    <h3 class="text-lg font-bold mb-1 text-pink-600">Tugas Pemrograman: PHP Switch Menentukan hari</h3>
+                    <p class="text-sm text-teks/70">Klik untuk melihat detail karya saya ✨</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- KOTAK MODAL DETAIL PROYEK -->
+        <div id="modalProyek" class="sembunyi fixed top-0 left-0 w-full h-full bg-teks/40 backdrop-blur-sm z-50 items-center justify-center p-4">
+            <div class="bg-putih bulat-lebih p-8 bayangan max-w-2xl w-full max-h-[85vh] overflow-y-auto relative garis-kotak">
+                
+                <!-- TOMBOL TUTUP -->
+                <button onclick="tutupProyek()" class="absolute top-4 right-4 text-pink-500 text-2xl font-bold bg-pinkLembut/70 w-8 h-8 rounded-full flex items-center justify-center hover:bg-pinkLembut">×</button>
+
+                <div class="text-center mb-6">
+                    <div class="w-20 h-20 bg-biruMuda/40 rounded-full flex items-center justify-center text-3xl mx-auto mb-3">🐘</div>
+                    <h3 class="text-2xl font-bold text-pink-600">Tugas Pemrograman: PHP Switch Menentukan hari</h3>
+                    <p class="text-teks/60">Bahasa Pemrograman: PHP</p>
+                </div>
+
+                <div class="space-y-4 text-teks/80 text-justify bg-krem/50 p-5 bulat">
+                    <p><strong>📌 Deskripsi Proyek:</strong><br>
+                    Ini adalah proyek tugas yang sudah pernah saya buat. Proyek ini bertujuan untuk memahami dan menerapkan penggunaan struktur kontrol percabangan <i>switch-case</i> pada bahasa pemrograman PHP. Program ini saya buat untuk menyelesaikan studi kasus pemilihan keputusan berdasarkan nilai atau kondisi tertentu.</p>
+
+                    <p><strong>⚙️ Isi & Cara Kerja Program:</strong><br>
+                    • Program menerima input berupa kode atau pilihan dari pengguna.<br>
+                    • Menggunakan perintah <code>switch</code> untuk memeriksa nilai variabel yang dimasukkan.<br>
+                    • Menjalankan perintah berbeda sesuai nilai <code>case</code> yang cocok.<br>
+                    • Ada perintah <code>default</code> untuk menangani input yang tidak terdaftar.<br>
+                    • Menampilkan hasil output yang jelas di layar.</p>
+
+                    <p><strong>🎯 Tujuan Pembuatan:</strong><br>
+                    Memahami alur logika percabangan, membandingkan dengan metode <i>if-else</i>, serta mempraktikkan penulisan sintaks PHP yang rapi dan benar. Ini adalah salah satu karya tugas saya yang paling saya banggakan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="text-center mt-10 text-pink-600/80 font-medium">
+            <p>✨ Terima Kasih Telah Berkunjung Ke Portofolio Saya ✨</p>
+        </footer>
+
+    </div>
+
+    <!-- ✅ JAVASCRIPT SUDAH DIPERBAIKI 100% BERFUNGSI -->
+    <script>
+        function bukaProyek() {
+            const modal = document.getElementById('modalProyek');
+            modal.classList.remove('sembunyi');
+            modal.classList.add('muncul');
+        }
+        function tutupProyek() {
+            const modal = document.getElementById('modalProyek');
+            modal.classList.remove('muncul');
+            modal.classList.add('sembunyi');
+        }
+    </script>
+
+</body>
+</html>
